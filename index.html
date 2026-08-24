@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Axe Accessibility Scanner Bookmarklet</title>
+<style>
+body { font-family: Arial, sans-serif; max-width: 700px; margin: 40px auto; padding: 0 20px; line-height: 1.6; color: #222; }.bookmarklet { display: inline-block; padding: 12px 20px; background: #2563eb; color: #fff; text-decoration: none; border-radius: 6px; font-weight: bold; }code { background: #f0f0f0; padding: 2px 5px; border-radius: 3px; }</style></head><body><h1>Axe Accessibility Scanner</h1><p>Drag the button below to your bookmarks bar. Then visit any website and click it to run a full axe-core accessibility scan on that page, right in your browser, no backend required.</p>
+
+<p><a class="bookmarklet" href="javascript:(function(){var s=document.createElement('script');s.src='https://siddarthsingh49.github.io/axe-scanner/scanner.js?t='+Date.now();document.body.appendChild(s);})();">Run Axe Scan</a></p>
+
+<h2>How to install</h2>
+<ol>
+<li>Make sure your bookmarks bar is visible (Cmd+Shift+B on Mac, Ctrl+Shift+B on Windows, in Chrome).</li>
+<li>Drag the blue Run Axe Scan button above onto your bookmarks bar.</li>
+<li>Visit any website you want to test.</li>
+<li>Click the Run Axe Scan bookmark. Results appear in a panel on the right side of the page, showing Pass, Fail, Needs Review, and N/A for each rule, with WCAG references and fix links.</li>
+</ol>
+
+<h2>Notes</h2>
+<p>Some websites block third-party scripts via a strict Content Security Policy, which may prevent the scan from loading. If that happens, try the official <a href="https://www.deque.com/axe/devtools/">axe DevTools browser extension</a> instead.</p>
+</body>
+</html>
